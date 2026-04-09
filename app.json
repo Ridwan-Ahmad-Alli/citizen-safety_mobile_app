@@ -1,0 +1,68 @@
+{
+  "expo": {
+    "name": "citizen-safety",
+    "slug": "citizen-safety",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "scheme": "citizensafety",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": false,
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.wobin.citizensafety",
+      "jsEngine": "jsc",
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false,
+        "NSLocationWhenInUseUsageDescription": "Allow Citizen Safety to use your location to automatically fill incident location fields.",
+        "NSLocationAlwaysUsageDescription": "Allow Citizen Safety to use your location in the background."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "package": "com.yourcompany.citizensafety",
+      "edgeToEdgeEnabled": true,
+      "jsEngine": "jsc",
+      "config": {
+        "googleMaps": {
+          "apiKey": "AIzaSyBSVfCxneDtpZUx3Q2LkQLiCMT_i_0Z4AU"
+        }
+      },
+      "permissions": [
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION"
+      ]
+    },
+    "web": {
+      "bundler": "metro",
+      "favicon": "./assets/images/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/images/splash-icon.png",
+          "imageWidth": 200,
+          "resizeMode": "contain",
+          "backgroundColor": "#ffffff"
+        }
+      ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "cd3ccf63-bf7e-4e9c-8333-36f1ad3fe003"
+      }
+    },
+    "owner": "wobin",
+    "runtimeVersion": {
+      "policy": "appVersion"
+    },
+    "updates": {
+      "url": "https://u.expo.dev/cd3ccf63-bf7e-4e9c-8333-36f1ad3fe003"
+    }
+  },
+  "expo-location": "~18.1.0"
+}
